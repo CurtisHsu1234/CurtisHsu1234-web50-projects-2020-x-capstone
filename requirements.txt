@@ -1,0 +1,17 @@
+Django Rest framework (maybe, already contained in mess/env or node_modules folders)(virtual environment folder)
+1.pip install djangorestframework
+
+React
+1. node.js installed    npm or npx?
+2. npm install websocket
+3. npm install js-cookie --save
+4. npm install --save react-router-dom
+
+Channels (maybe, already contained in mess/env folder or node_modules)(virtual environment folder)
+1.python -m pip install -U channels
+
+2.We also assume that you have Channels installed already. You can tell Channels is installed by running the following command:
+
+$ python3 -c 'import channels; print(channels.__version__)'
+
+3.$ python3 -m pip install channels_redis

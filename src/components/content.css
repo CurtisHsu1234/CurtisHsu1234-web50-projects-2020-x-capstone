@@ -1,0 +1,30 @@
+.a {
+    background-color: #33ccff;   
+    color: white;
+    width: 35%;  
+    word-break: break-all;  
+    margin-left: 65%;
+    /* margin-top: 20px; */
+    border-radius: 10px; 
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.b {
+    background-color: #33ccff;
+    color: white;
+    width: 35%;
+    word-break: break-all; 
+    border-radius: 10px; 
+    /* margin-top: 20px; */
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+#a {
+    margin-left: 65%;
+    
+}
+
+
+
